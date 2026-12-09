@@ -43,7 +43,7 @@
 ### Carlector, 차량용 앱 공모전
 
 - 기간: 2026.10 ~ 2026.11, 현대자동차그룹 차량용 앱 개발 공모전 (3인 팀)
-- 저장소: [Carlector](https://github.com/minwoo-0112/Carlector) (원본: [TH031107/Carlector](https://github.com/TH031107/Carlector))
+- 저장소: [Carlector](https://github.com/minwoo-0112/Carlector)
 - 내용: 주행 시간과 거리, 주차 상태를 확인해 일일 운행 미션과 차량 관리 미션을 달성하면 티켓을 주는 운전 습관 컬렉션 앱. 차량 앱은 Kotlin과 Android Studio로 만들고 Pleos Connect 환경에서 검증
 - 맡은 일: 수집·보상 로직, 시스템 통합, 검증
 - 검증: Virtual Console에서 시나리오를 만들어 조건 충족 후 D단 정지 시 미지급, P단 전환 시 지급, 재주차와 앱 재실행 시 중복 미지급을 확인
